@@ -1,0 +1,20 @@
+# QUSAI - Complete Requirements
+# بسم الله الرحمن الرحيم
+
+# Core dependencies
+gradio==4.16.0
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.25.0
+
+# For graph validation
+networkx>=3.0
+matplotlib>=3.7.0
+
+# JSON and data handling
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Optional but recommended
+sentencepiece>=0.1.99
+protobuf>=3.20.0
